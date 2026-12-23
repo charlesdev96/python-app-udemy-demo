@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: python-app
+  description: A Python application that displays time.
+  # Example for optional annotations
+  annotations:
+    github.com/project-slug: charlesdev96/python-app-udemy-demo
+  #   backstage.io/techdocs-ref: dir:.
+spec:
+  type: service
+  owner: development
+  lifecycle: experimental
