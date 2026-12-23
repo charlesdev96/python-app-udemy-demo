@@ -1,0 +1,15 @@
+site_name: 'Python App Udemy Demo'
+site_description: 'Main documentation for the Python App Udemy Demo project.'
+repo_url: https://github.com/charlesdev96/python-app-udemy-demo
+edit_uri: edit/main/docs
+
+plugins:
+  - techdocs-core
+  - redirects:
+      redirect_maps:
+        'index.md': 'overview/what-is-backstage.md'
+
+# For sidebar navigation on https://backstage.io/, see `microsite/sidebars.js`
+nav:
+  - Overview:
+      - Getting started: 'docs/index.md'
